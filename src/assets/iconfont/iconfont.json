@@ -1,0 +1,114 @@
+{
+  "id": "4467323",
+  "name": "znyun_elementui_icon",
+  "font_family": "iconfont",
+  "css_prefix_text": "icon-",
+  "description": "",
+  "glyphs": [
+    {
+      "icon_id": "30500215",
+      "name": "会员管理",
+      "font_class": "huiyuanguanli",
+      "unicode": "e73c",
+      "unicode_decimal": 59196
+    },
+    {
+      "icon_id": "7489787",
+      "name": "服务管理",
+      "font_class": "service",
+      "unicode": "e601",
+      "unicode_decimal": 58881
+    },
+    {
+      "icon_id": "1485356",
+      "name": "提现",
+      "font_class": "tixian",
+      "unicode": "e603",
+      "unicode_decimal": 58883
+    },
+    {
+      "icon_id": "902050",
+      "name": "评论",
+      "font_class": "pinglun",
+      "unicode": "e63a",
+      "unicode_decimal": 58938
+    },
+    {
+      "icon_id": "18480971",
+      "name": "01_商家入驻管理",
+      "font_class": "shangjiaruzhuguanli",
+      "unicode": "e630",
+      "unicode_decimal": 58928
+    },
+    {
+      "icon_id": "6570234",
+      "name": "文件",
+      "font_class": "wenjian",
+      "unicode": "e61d",
+      "unicode_decimal": 58909
+    },
+    {
+      "icon_id": "11641881",
+      "name": "视频",
+      "font_class": "shipin",
+      "unicode": "e622",
+      "unicode_decimal": 58914
+    },
+    {
+      "icon_id": "9881679",
+      "name": "KHCFDC_音频文件",
+      "font_class": "yinpinwenjian",
+      "unicode": "e6ed",
+      "unicode_decimal": 59117
+    },
+    {
+      "icon_id": "13998353",
+      "name": "图文",
+      "font_class": "tuwen",
+      "unicode": "e6e9",
+      "unicode_decimal": 59113
+    },
+    {
+      "icon_id": "12358707",
+      "name": "素材",
+      "font_class": "sucai",
+      "unicode": "e635",
+      "unicode_decimal": 58933
+    },
+    {
+      "icon_id": "5712928",
+      "name": "优惠券",
+      "font_class": "youhuiquan",
+      "unicode": "e61f",
+      "unicode_decimal": 58911
+    },
+    {
+      "icon_id": "565981",
+      "name": "订单",
+      "font_class": "dingdan",
+      "unicode": "e63b",
+      "unicode_decimal": 58939
+    },
+    {
+      "icon_id": "4388101",
+      "name": "系统管理",
+      "font_class": "xitongguanli",
+      "unicode": "e60a",
+      "unicode_decimal": 58890
+    },
+    {
+      "icon_id": "7898842",
+      "name": "用户中心",
+      "font_class": "yonghuzhongxin",
+      "unicode": "e600",
+      "unicode_decimal": 58880
+    },
+    {
+      "icon_id": "27285346",
+      "name": "新闻资讯",
+      "font_class": "xinwen",
+      "unicode": "e78d",
+      "unicode_decimal": 59277
+    }
+  ]
+}

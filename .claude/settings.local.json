@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(port=4040 npm run dev)",
+      "Bash(npm install)",
+      "Bash(npm cache clean:*)",
+      "Bash(yarn install)",
+      "Bash(npm install:*)",
+      "Bash(lsof:*)",
+      "Bash(npm run dev:*)",
+      "Bash(npm run lint)",
+      "Bash(pkill:*)",
+      "Bash(NODE_OPTIONS=\"--max-old-space-size=8192\" PORT=4040 npm run dev)",
+      "Bash(NODE_OPTIONS=\"--max-old-space-size=8192 --openssl-legacy-provider\" PORT=4040 npm run dev)",
+      "Bash(NODE_OPTIONS=\"--openssl-legacy-provider\" npm run dev)",
+      "Bash(PORT=4040 NODE_OPTIONS=\"--openssl-legacy-provider\" npm run dev)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

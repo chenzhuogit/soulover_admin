@@ -1,0 +1,668 @@
+/**
+* 通用css样式布局处理
+* Copyright (c) 2019 ruoyi
+*/
+
+/** 基础通用 **/
+.pb0 {
+   padding-bottom: 0 !important;
+}
+.pt5 {
+   padding-top: 5px;
+}
+
+.pt10 {
+   padding-top: 10px;
+}
+
+.pr5 {
+   padding-right: 5px;
+}
+
+.pb5 {
+   padding-bottom: 5px;
+}
+
+.pb10 {
+   padding-bottom: 10px;
+}
+
+.pl5 {
+   padding-left: 5px;
+}
+
+.mt5 {
+   margin-top: 5px;
+}
+
+.mr5 {
+   margin-right: 5px;
+}
+
+.mr10 {
+   margin-right: 10px !important;
+}
+
+.mr15 {
+   margin-right: 15px;
+}
+
+.mb0 {
+   margin-bottom: 0px;
+}
+
+.mb5 {
+   margin-bottom: 5px;
+}
+
+.mb8 {
+   margin-bottom: 8px;
+}
+
+.ml5 {
+   margin-left: 5px;
+}
+
+.mt0 {
+   margin-top: 0px;
+}
+
+.mt10 {
+   margin-top: 10px;
+}
+
+.mr10 {
+   margin-right: 10px;
+}
+
+.mb10 {
+   margin-bottom: 10px;
+}
+
+.mb15 {
+   margin-bottom: 15px;
+}
+
+.mb20 {
+   margin-bottom: 20px;
+}
+
+.mb25 {
+   margin-bottom: 25px;
+}
+
+.mb30 {
+   margin-bottom: 30px;
+}
+
+.mb35 {
+   margin-bottom: 35px;
+}
+
+.ml10 {
+   margin-left: 10px;
+}
+
+.mt20 {
+   margin-top: 20px;
+}
+
+.mr20 {
+   margin-right: 20px;
+}
+
+.mb20 {
+   margin-bottom: 20px;
+}
+
+.ml20 {
+   margin-left: 20px;
+}
+
+.font12 {
+   font-size: 12px;
+}
+
+.font13 {
+   font-size: 13px;
+}
+
+.font14 {
+   font-size: 14px;
+}
+
+.h1, .h2, .h3, .h4, .h5, .h6, h1, h2, h3, h4, h5, h6 {
+   font-family: inherit;
+   /*font-weight: 500;*/
+   line-height: 1.1;
+   color: inherit;
+}
+
+.el-message-box__status + .el-message-box__message {
+   word-break: break-word;
+}
+
+.el-dialog:not(.is-fullscreen) {
+   margin-top: 6vh !important;
+}
+
+.el-dialog__wrapper.scrollbar .el-dialog .el-dialog__body {
+   overflow: auto;
+   overflow-x: hidden;
+   max-height: 70vh;
+   padding: 10px 20px 0;
+}
+
+.el-table {
+   .el-table__header-wrapper, .el-table__fixed-header-wrapper {
+      th {
+         word-break: break-word;
+         background-color: #f8f8f9;
+         color: #515a6e;
+         height: 40px;
+         font-size: 13px;
+      }
+   }
+
+   .el-table__body-wrapper {
+      .el-button [class*="el-icon-"] + span {
+         margin-left: 1px;
+      }
+   }
+}
+
+/** 表单布局 **/
+.form-header {
+   font-size: 15px;
+   color: #6379bb;
+   border-bottom: 1px solid #ddd;
+   margin: 8px 10px 25px 10px;
+   padding-bottom: 5px
+}
+
+/** 表格布局 **/
+.pagination-container {
+   position: relative;
+   height: 25px;
+   margin-bottom: 10px;
+   margin-top: 15px;
+   padding: 10px 20px !important;
+}
+
+/* tree border */
+.tree-border {
+   margin-top: 5px;
+   border: 1px solid #e5e6e7;
+   background: #FFFFFF none;
+   border-radius: 4px;
+}
+
+.pagination-container .el-pagination {
+   right: 0;
+   position: absolute;
+}
+
+@media (max-width: 768px) {
+   .pagination-container .el-pagination > .el-pagination__jump {
+      display: none !important;
+   }
+   .pagination-container .el-pagination > .el-pagination__sizes {
+      display: none !important;
+   }
+}
+
+.el-table .fixed-width .el-button--mini {
+   padding-left: 0;
+   padding-right: 0;
+   width: inherit;
+}
+
+/** 表格更多操作下拉样式 */
+.el-table .el-dropdown-link, .el-table .el-dropdown-selfdefine {
+   cursor: pointer;
+   margin-left: 5px;
+}
+
+.el-table .el-dropdown, .el-icon-arrow-down {
+   font-size: 12px;
+}
+
+.el-tree-node__content > .el-checkbox {
+   margin-right: 8px;
+}
+
+.list-group-striped > .list-group-item {
+   border-left: 0;
+   border-right: 0;
+   border-radius: 0;
+   padding-left: 0;
+   padding-right: 0;
+}
+
+.list-group {
+   padding-left: 0px;
+   list-style: none;
+}
+
+.list-group-item {
+   border-bottom: 1px solid #e7eaec;
+   border-top: 1px solid #e7eaec;
+   margin-bottom: -1px;
+   padding: 11px 0px;
+   font-size: 13px;
+}
+
+.pull-right {
+   float: right !important;
+}
+
+.el-card__header {
+   padding: 14px 15px 7px;
+   min-height: 40px;
+}
+
+.el-card__body {
+   padding: 15px 20px 20px 20px;
+}
+
+.card-box {
+   padding-right: 15px;
+   padding-left: 15px;
+   margin-bottom: 10px;
+}
+
+/* button color */
+.el-button--cyan.is-active,
+.el-button--cyan:active {
+   background: #20B2AA;
+   border-color: #20B2AA;
+   color: #FFFFFF;
+}
+
+.el-button--cyan:focus,
+.el-button--cyan:hover {
+   background: #48D1CC;
+   border-color: #48D1CC;
+   color: #FFFFFF;
+}
+
+.el-button--cyan {
+   background-color: #20B2AA;
+   border-color: #20B2AA;
+   color: #FFFFFF;
+}
+
+/* text color */
+.text-navy {
+   color: #1ab394;
+}
+
+.text-primary {
+   color: inherit;
+}
+
+.text-success {
+   color: #1c84c6;
+}
+
+.text-info {
+   color: #23c6c8;
+}
+
+.text-warning {
+   color: #f8ac59;
+}
+
+.text-danger {
+   color: #ed5565;
+}
+
+.text-muted {
+   color: #888888;
+}
+
+/* image */
+.img-circle {
+   border-radius: 50%;
+}
+
+.img-lg {
+   width: 120px;
+   height: 120px;
+}
+
+.avatar-upload-preview {
+   position: relative;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   width: 200px;
+   height: 200px;
+   border-radius: 50%;
+   box-shadow: 0 0 4px #ccc;
+   overflow: hidden;
+}
+
+/* 拖拽列样式 */
+.sortable-ghost {
+   opacity: .8;
+   color: #fff !important;
+   background: #42b983 !important;
+}
+
+.top-right-btn {
+   position: relative;
+   float: right;
+}
+
+/************* 扩展 ************/
+/*.el-table__body-wrapper::-webkit-scrollbar {
+ width: 8px; !*滚动条宽度*!
+ height: 8px; !*滚动条高度*!
+}
+.el-table__body-wrapper::-webkit-scrollbar-track {
+ border-radius: 10px; !*滚动条的背景区域的圆角*!
+ -webkit-box-shadow: inset 0 0 6px rgba(238,238,238, 0.3);
+ background-color: #eeeeee; !*滚动条的背景颜色*!
+}
+.el-table__body-wrapper::-webkit-scrollbar-thumb {
+ border-radius: 10px; !*滚动条的圆角*!
+ -webkit-box-shadow: inset 0 0 6px rgba(145, 143, 0143, 0.3);
+ background-color: rgb(145, 143, 143); !*滚动条的背景颜色*!
+}*/
+
+::v-deep .el-icon-arrow-right:before {
+   content: "▶";
+   color: #666666;
+   font-size: 12px;
+   font-weight: 700px;
+}
+
+.el-table__expand-icon .el-icon-arrow-right:before {
+   content: "▶";
+}
+
+[class*="el-table__row--level"] .el-table__expand-icon {
+   transform: rotate(0);
+}
+
+.el-table__expand-icon--expanded .el-icon-arrow-right:before {
+   content: "▼";
+}
+
+.el-table__placeholder::before {
+   margin-left: 20px;
+}
+
+.image-cell {
+   padding-top: 7px !important;
+   padding-bottom: 0 !important;
+}
+
+.switch_isShow .el-dialog__wrapper {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+.switch_isShow .el-switch__label * {
+   line-height: 1;
+   font-size: 12px;
+   display: inline-block;
+}
+
+.switch_isShow .el-switch__label {
+   position: absolute;
+   display: none;
+   color: #fff !important;
+   font-size: 12px !important;
+}
+
+/*打开时文字位置设置*/
+.switch_isShow .el-switch__label--right {
+   z-index: 1;
+   right: 7px;
+}
+
+/*关闭时文字位置设置*/
+.switch_isShow .el-switch__label--left {
+   z-index: 1;
+   left: 7px;
+}
+
+/*显示文字*/
+.switch_isShow .el-switch__label.is-active {
+   display: block;
+}
+
+/*开关宽度*/
+.switch_isShow.el-switch .el-switch__core,
+.switch_isShow.el-switch .el-switch__label {
+   width: 50px !important;
+}
+
+/*.dialog_editContent {
+   // dialog标题下加一条线
+   .el-dialog__header {
+      border-bottom: 1px solid #eee;
+      padding-bottom: 15px !important;
+   }
+
+   .el-dialog__body {
+      padding-top: 20px;
+      padding-bottom: 10px;
+   }
+}*/
+
+.el-dialog__header {
+   border-bottom: 1px solid #eee;
+   padding-bottom: 15px !important;
+}
+
+.el-dialog__body {
+   padding-top: 20px;
+   padding-bottom: 20px !important;
+}
+
+.el-dropdown-link {
+   cursor: pointer;
+   color: #409EFF;
+   font-size: 12px;
+}
+.el-icon-arrow-down {
+   font-size: 12px;
+}
+
+.dialog-bottom {
+   margin-top: 40px;
+   text-align: center;
+}
+
+.c_border {
+   border:1px solid red;
+}
+
+.c_border2 {
+   border:1px solid blue;
+}
+
+
+/****************************************************/
+.acea-row {
+   display: -webkit-box;
+   display: -moz-box;
+   display: -webkit-flex;
+   display: -ms-flexbox;
+   display: flex !important;
+   -webkit-box-lines: multiple;
+   -moz-box-lines: multiple;
+   -o-box-lines: multiple;
+   -webkit-flex-wrap: wrap;
+   -ms-flex-wrap: wrap;
+   flex-wrap: wrap;
+   /* 辅助类 */
+}
+.acea-row.row-middle {
+   -webkit-box-align: center;
+   -moz-box-align: center;
+   -o-box-align: center;
+   -ms-flex-align: center;
+   -webkit-align-items: center;
+   align-items: center;
+}
+.acea-row.row-right {
+   -webkit-box-pack: end;
+   -moz-box-pack: end;
+   -o-box-pack: end;
+   -ms-flex-pack: end;
+   -webkit-justify-content: flex-end;
+   justify-content: flex-end;
+}
+.acea-row.row-bottom {
+   -webkit-box-align: end;
+   -moz-box-align: end;
+   -o-box-align: end;
+   -ms-flex-align: end;
+   -webkit-align-items: flex-end;
+   align-items: flex-end;
+}
+.acea-row.row-around {
+   justify-content: space-around;
+   -webkit-justify-content: space-around;
+}
+.acea-row.row-between {
+   -webkit-box-pack: justify;
+   -moz-box-pack: justify;
+   -o-box-pack: justify;
+   -ms-flex-pack: justify;
+   -webkit-justify-content: space-between;
+   justify-content: space-between;
+}
+/* 上下左右垂直居中 */
+.acea-row.row-center-wrapper {
+   -webkit-box-align: center;
+   -moz-box-align: center;
+   -o-box-align: center;
+   -ms-flex-align: center;
+   -webkit-align-items: center;
+   align-items: center;
+   -webkit-box-pack: center;
+   -moz-box-pack: center;
+   -o-box-pack: center;
+   -ms-flex-pack: center;
+   -webkit-justify-content: center;
+   justify-content: center;
+}
+/* 上下两边居中对齐 */
+.acea-row.row-between-wrapper {
+   -webkit-box-align: center;
+   -moz-box-align: center;
+   -o-box-align: center;
+   -ms-flex-align: center;
+   -webkit-align-items: center;
+   align-items: center;
+   -webkit-box-pack: justify;
+   -moz-box-pack: justify;
+   -o-box-pack: justify;
+   -ms-flex-pack: justify;
+   -webkit-justify-content: space-between;
+   justify-content: space-between;
+}
+.acea-row.row-column-around {
+   -webkit-flex-direction: column;
+   -ms-flex-direction: column;
+   flex-direction: column;
+   justify-content: space-around;
+   -webkit-justify-content: space-around;
+}
+
+/* 去掉滚动条 */
+.scrollbarAll::-webkit-scrollbar {
+   display: none; /* Chrome Safari */
+}
+
+.scrollbarAll {
+   scrollbar-width: none; /* firefox */
+   -ms-overflow-style: none; /* IE 10+ */
+   overflow-x: hidden;
+   overflow-y: auto;
+}
+
+.cameraIconfont{
+   color: #898989;
+   font-size: 26px;
+}
+
+/**
+ * 上传图片的照相机
+ */
+.upLoadPicBox{
+   display: inline-block;
+   cursor: pointer;
+
+   .picture {
+      width: 60px;
+      height: 60px;
+      border: 1px dotted rgba(0, 0, 0, 0.1);
+      border-radius: 2px;
+
+      img {
+         width: 100%;
+         height: 100%;
+         vertical-align: top; //去除img底部空隙
+      }
+   }
+   .upLoad {
+      width: 58px;
+      height: 58px;
+      line-height: 58px;
+      border: 1px dotted rgba(0, 0, 0, 0.1);
+      border-radius: 4px;
+      background: rgba(0, 0, 0, 0.02);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+   }
+}
+
+.img-title {
+   padding-top: 12px;
+   padding-bottom: 12px;
+   display: flex;
+   justify-content: center
+}
+
+.demo-table-expand {
+   font-size: 0;
+   width: 1100px;
+   padding-left: 50px;
+}
+
+.demo-table-expand label {
+   width: 90px;
+   color: #99a9bf;
+}
+
+.demo-table-expand .el-form-item {
+   margin-right: 0;
+   margin-bottom: 0;
+   width: 25%;
+}
+
+
+.demo-table-expand2 {
+   font-size: 0;
+   width: 1100px;
+   padding-left: 50px;
+}
+
+.demo-table-expand2 label {
+   width: 90px;
+   color: #99a9bf;
+}
+
+.demo-table-expand2 .el-form-item {
+   margin-right: 0;
+   margin-bottom: 0;
+   width: 100%;
+}
